@@ -1,0 +1,6 @@
+openai>=1.50.0
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+ffmpeg-python>=0.2.0
+faster-whisper>=1.0.3
+requests>=2.32.0
