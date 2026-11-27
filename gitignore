@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+output/
+temp/
+assets/*.mp4
+!assets/.gitkeep
